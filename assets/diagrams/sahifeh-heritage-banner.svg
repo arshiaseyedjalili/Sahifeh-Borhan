@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="100%">
+  <defs>
+    <linearGradient id="sbBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#041512"/>
+      <stop offset="50%" stop-color="#082822"/>
+      <stop offset="100%" stop-color="#041512"/>
+    </linearGradient>
+    <linearGradient id="sbGold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B45309"/>
+      <stop offset="50%" stop-color="#FEF08A"/>
+      <stop offset="100%" stop-color="#14B8A6"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="1196" height="166" rx="16" fill="url(#sbBg)" stroke="url(#sbGold)" stroke-width="2.4"/>
+  <rect x="10" y="10" width="1180" height="150" rx="12" fill="none" stroke="#EAB308" stroke-opacity="0.24"/>
+  <text x="600" y="42" text-anchor="middle" fill="#5EEAD4" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" letter-spacing="3">
+    NATIONAL CULTURAL &amp; SPIRITUAL AI INITIATIVE · THE LIVING DIGITAL SOUL OF NAHJ AL-BALAGHA
+  </text>
+  <text x="600" y="84" text-anchor="middle" fill="#FEF08A" font-family="DejaVu Sans, sans-serif" font-size="27" font-weight="800">
+    SAHIFEH BORHAN · 7-AGENT COGNITIVE COUNCIL &amp; UNIVERSAL LLM ENGINE
+  </text>
+  <text x="600" y="118" text-anchor="middle" fill="#E2E8F0" font-family="DejaVu Sans, sans-serif" font-size="15.5" font-weight="600">
+    Plug In ANY Local Model (Ollama · LM Studio · vLLM · Offline Graph) or Cloud API Key (Gemini · OpenAI · Claude · OpenRouter · Custom)
+  </text>
+  <text x="600" y="146" text-anchor="middle" fill="#99F6E4" font-family="DejaVu Sans Mono, monospace" font-size="12" letter-spacing="1">
+    GROUNDED IN AUTHENTIC SERMONS, LETTERS &amp; WISDOMS  ·  CLASSICAL &amp; YOUTH MODES  ·  DEV BY ARSHIAAI
+  </text>
+</svg>

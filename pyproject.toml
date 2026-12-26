@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sahifeh-borhan"
+version = "2.0.0"
+description = "Sahifeh Borhan (صحیفه برهان) — The Digital Living Soul of Nahj al-Balagha: Hierarchical 7-Agent Wisdom Council, Universal Local/Cloud LLM Engine & Next.js 15 Illuminated Studio"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Arshia Seyedjalili (ArshiaAi)", email = "seyedjalili.ai@gmail.com"}]
+requires-python = ">=3.10"
+keywords = ["nahj-al-balagha", "persian", "islamic-ai", "multi-agent", "rag", "ollama", "llm", "cultural-heritage", "nextjs"]
+dependencies = [
+    "click>=8.1",
+    "rich>=13.7",
+    "requests>=2.31",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+web = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.30",
+    "pydantic>=2.7",
+]
+dev = [
+    "pytest>=8.0",
+    "httpx>=0.27",
+]
+
+[project.scripts]
+sahifeh = "sahifeh_borhan.cli:cli"
+
+[tool.setuptools.packages.find]
+include = ["sahifeh_borhan*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

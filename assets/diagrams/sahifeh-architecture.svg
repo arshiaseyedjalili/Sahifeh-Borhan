@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" width="100%">
+  <defs>
+    <linearGradient id="bgS" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#041512"/>
+      <stop offset="100%" stop-color="#07221D"/>
+    </linearGradient>
+    <marker id="arG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#EAB308"/>
+    </marker>
+    <marker id="arT" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#14B8A6"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="390" rx="18" fill="url(#bgS)" stroke="#134E4A" stroke-width="2"/>
+  <text x="40" y="42" fill="#FEF08A" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="700" letter-spacing="2">
+    SAHIFEH BORHAN v2.0 · 7-AGENT NAHJ AL-BALAGHA WISDOM COUNCIL &amp; UNIVERSAL MULTI-PROVIDER ARCHITECTURE
+  </text>
+
+  <!-- Stage 1 -->
+  <rect x="36" y="74" width="240" height="175" rx="14" fill="#03100E" stroke="#14B8A6" stroke-width="1.8"/>
+  <text x="54" y="102" fill="#5EEAD4" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="700">01 · SEMANTIC ROUTER</text>
+  <text x="54" y="128" fill="#FFFFFF" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700">BM25 Persian/Arabic</text>
+  <text x="54" y="155" fill="#99F6E4" font-family="DejaVu Sans, sans-serif" font-size="12">• Cross-script normalizer</text>
+  <text x="54" y="176" fill="#99F6E4" font-family="DejaVu Sans, sans-serif" font-size="12">• Scores all 7 agent branches</text>
+  <text x="54" y="197" fill="#99F6E4" font-family="DejaVu Sans, sans-serif" font-size="12">• Extracts Arabic + Persian</text>
+  <text x="54" y="218" fill="#5EEAD4" font-family="DejaVu Sans Mono, monospace" font-size="11.5">→ Verified Nahj Citations</text>
+
+  <line x1="276" y1="162" x2="310" y2="162" stroke="#EAB308" stroke-width="2.2" marker-end="url(#arG)"/>
+
+  <!-- Stage 2 -->
+  <rect x="314" y="74" width="275" height="175" rx="14" fill="#03100E" stroke="#EAB308" stroke-width="1.8"/>
+  <text x="332" y="102" fill="#FEF08A" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="700">02 · 7-AGENT SOUL TREE</text>
+  <text x="332" y="128" fill="#FFFFFF" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700">Bottom-Up Deliberation</text>
+  <text x="332" y="155" fill="#FEF9C3" font-family="DejaVu Sans, sans-serif" font-size="12">• L2: Child, Marriage, Child/Women Rights</text>
+  <text x="332" y="176" fill="#FEF9C3" font-family="DejaVu Sans, sans-serif" font-size="12">• L1: Spiritual Psychologist &amp; Jurist</text>
+  <text x="332" y="197" fill="#FEF9C3" font-family="DejaVu Sans, sans-serif" font-size="12">• L0: Grand Wisdom Synthesizer (#1)</text>
+  <text x="332" y="218" fill="#EAB308" font-family="DejaVu Sans Mono, monospace" font-size="11.5">→ Classical or Youth Soul Tone</text>
+
+  <line x1="589" y1="162" x2="623" y2="162" stroke="#14B8A6" stroke-width="2.2" marker-end="url(#arT)"/>
+
+  <!-- Stage 3 -->
+  <rect x="627" y="74" width="265" height="175" rx="14" fill="#03100E" stroke="#5EEAD4" stroke-width="1.8"/>
+  <text x="645" y="102" fill="#5EEAD4" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="700">03 · UNIVERSAL LLM BUS</text>
+  <text x="645" y="128" fill="#FFFFFF" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700">Any Local or Cloud Key</text>
+  <text x="645" y="155" fill="#CBD5E1" font-family="DejaVu Sans, sans-serif" font-size="12">• Local: Ollama · LM Studio · vLLM</text>
+  <text x="645" y="176" fill="#CBD5E1" font-family="DejaVu Sans, sans-serif" font-size="12">• Cloud: Gemini · OpenAI · Claude</text>
+  <text x="645" y="197" fill="#CBD5E1" font-family="DejaVu Sans, sans-serif" font-size="12">• Custom: OpenRouter · AvalAI · Proxy</text>
+  <text x="645" y="218" fill="#34D399" font-family="DejaVu Sans Mono, monospace" font-size="11.5">→ + 100% Offline Fallback Mode</text>
+
+  <line x1="892" y1="162" x2="926" y2="162" stroke="#EAB308" stroke-width="2.2" marker-end="url(#arG)"/>
+
+  <!-- Stage 4 -->
+  <rect x="930" y="74" width="234" height="175" rx="14" fill="#03100E" stroke="#F59E0B" stroke-width="1.8"/>
+  <text x="948" y="102" fill="#FDE68A" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="700">04 · EXPERIENCE</text>
+  <text x="948" y="128" fill="#FFFFFF" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700">Sanctuary Studio &amp; CLI</text>
+  <text x="948" y="155" fill="#E2E8F0" font-family="DejaVu Sans, sans-serif" font-size="12">• Next.js 15 Illuminated UI</text>
+  <text x="948" y="176" fill="#E2E8F0" font-family="DejaVu Sans, sans-serif" font-size="12">• Live 7-Node Tree Trace</text>
+  <text x="948" y="197" fill="#E2E8F0" font-family="DejaVu Sans, sans-serif" font-size="12">• Runtime API-Key Vault</text>
+  <text x="948" y="218" fill="#FDE68A" font-family="DejaVu Sans Mono, monospace" font-size="11.5">→ sahifeh ask | serve</text>
+
+  <!-- Bottom CLI Strip -->
+  <rect x="36" y="278" width="1128" height="82" rx="14" fill="#03100E" stroke="#134E4A" stroke-width="1.5"/>
+  <text x="58" y="306" fill="#EAB308" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="700">
+    ZERO VENDOR LOCK-IN — RUN WITH LOCAL OLLAMA, ANY CLOUD KEY, OR 100% OFFLINE
+  </text>
+  <text x="58" y="335" fill="#99F6E4" font-family="DejaVu Sans Mono, monospace" font-size="12">
+    sahifeh providers  ·  sahifeh tree  ·  sahifeh knowledge  ·  sahifeh ask --provider ollama|gemini|openai|anthropic|custom  ·  sahifeh serve
+  </text>
+</svg>
