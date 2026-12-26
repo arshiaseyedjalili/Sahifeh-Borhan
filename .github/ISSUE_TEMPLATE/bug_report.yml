@@ -1,0 +1,23 @@
+name: Bug Report
+description: Report a bug in the CLI, Universal LLM Provider Engine, or Next.js Studio
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Clear description of the bug (never paste real API keys!).
+    validations:
+      required: true
+  - type: input
+    id: provider
+    attributes:
+      label: Provider & Model Used
+      placeholder: "e.g. ollama (qwen2.5:14b), gemini, custom, offline"
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to Reproduce
+    validations:
+      required: true

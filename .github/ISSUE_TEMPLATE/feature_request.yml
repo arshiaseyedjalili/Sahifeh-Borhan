@@ -1,0 +1,29 @@
+name: Feature Request / Knowledge Proposal
+description: Propose a new LLM provider, Nahj al-Balagha corpus addition, or Studio feature
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Proposal Summary (English or فارسی)
+      description: Describe the feature, LLM provider, or Nahj al-Balagha topic you would like to add.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Component Area
+      options:
+        - 7-Agent Cognitive Council & Corpus (data/knowledges)
+        - Universal LLM Provider Engine (Ollama / Cloud / Custom API)
+        - Next.js 15 Illuminated Sanctuary Studio (web/)
+        - CLI & FastAPI Backend
+        - Documentation (EN / FA)
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Technical Details or References
+      description: Include sermon/letter numbers, API specs, or mockups if applicable.
