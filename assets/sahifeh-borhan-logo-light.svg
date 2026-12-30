@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 240" width="720" height="240" role="img" aria-label="sahifeh-borhan 2026 semantic architectural logotype">
+  <defs>
+    <linearGradient id="bg-sahifeh-borhan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF9F6"/>
+      <stop offset="100%" stop-color="#F2EFE9"/>
+    </linearGradient>
+    <linearGradient id="gold-sahifeh-borhan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4A017"/>
+      <stop offset="48%" stop-color="#9A6B06"/>
+      <stop offset="100%" stop-color="#6B4703"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="240" fill="url(#bg-sahifeh-borhan)"/>
+  
+  <g transform="translate(56, 60)">
+    
+        <path d="M 10 22 C 26 14 46 18 60 30 C 74 18 94 14 110 22 L 110 96 C 92 89 74 91 60 103 C 46 91 28 89 10 96 Z" fill="url(#gold-sahifeh-borhan)"/>
+        <path d="M 2 28 L 7 28 L 7 92 L 2 92 Z M 113 28 L 118 28 L 118 92 L 113 92 Z" fill="url(#gold-sahifeh-borhan)" opacity="0.72"/>
+        <!-- Negative-space Persian pointed Mihrab arch carved into the manuscript -->
+        <path d="M 32 88 L 32 58 C 32 39 46 31 60 23 C 74 31 88 39 88 58 L 88 88 C 76 84 67 86 60 92 C 53 86 44 84 32 88 Z" fill="#FAF9F6"/>
+        <!-- 7 Cognitive Council Light Rays converging on the prism -->
+        <g stroke="url(#gold-sahifeh-borhan)" stroke-width="1.5" stroke-linecap="round">
+          <line x1="60" y1="25" x2="60" y2="54"/>
+          <line x1="47" y1="32" x2="56" y2="58"/>
+          <line x1="73" y1="32" x2="64" y2="58"/>
+          <line x1="37" y1="44" x2="53" y2="62"/>
+          <line x1="83" y1="44" x2="67" y2="62"/>
+          <line x1="33" y1="60" x2="52" y2="67"/>
+          <line x1="87" y1="60" x2="68" y2="67"/>
+        </g>
+        <!-- Central Diamond Prism -->
+        <polygon points="60,52 70,69 60,86 50,69" fill="url(#gold-sahifeh-borhan)"/>
+  </g>
+  <g transform="translate(216, 0)">
+    
+        <text x="0" y="106" fill="#0B0B0D" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-weight="600" letter-spacing="4">SAHIFEH</text>
+        <text x="0" y="154" fill="url(#gold-sahifeh-borhan)" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-weight="600" letter-spacing="4.8">BORHAN</text>
+        <!-- Custom calligraphic R-H ligature flourish -->
+        <path d="M 118 152 Q 134 166 150 150" fill="none" stroke="url(#gold-sahifeh-borhan)" stroke-width="2.6" stroke-linecap="round"/>
+        <text x="0" y="182" fill="#52525B" font-family="'JetBrains Mono', monospace" font-size="10.5" letter-spacing="2.4">7-AGENT WISDOM COUNCIL · NAHJ AL-BALAGHA</text>
+  </g>
+</svg>

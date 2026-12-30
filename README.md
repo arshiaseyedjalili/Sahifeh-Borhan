@@ -1,5 +1,14 @@
 <div align="center">
 
+<!-- WATCHTOWER_2026_LOGO -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sahifeh-borhan-logo.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/sahifeh-borhan-logo-light.svg" />
+  <img alt="Sahifeh Borhan (صحیفه برهان) — 2026 Semantic Architectural Logotype" src="./assets/sahifeh-borhan-logo.svg" width="540" />
+</picture>
+<br />
+
+
 <img src="./assets/sahifeh-borhan-hero-banner.png" width="100%" alt="Sahifeh Borhan (صحیفه برهان) — The Digital Living Soul of Nahj al-Balagha" />
 
 <br />
