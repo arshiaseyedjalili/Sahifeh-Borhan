@@ -54,6 +54,13 @@
 ---
 
 > ### A National Cultural & Spiritual AI Initiative — *The Digital Living Soul of Nahj al-Balagha*
+
+
+---
+
+## Contributing
+
+Contributions are welcome! Start with a [good first issue](https://github.com/arshiaseyedjalili/Sahifeh-Borhan/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22), read [CONTRIBUTING.md](CONTRIBUTING.md), and join the conversation in [Discussions](https://github.com/arshiaseyedjalili/Sahifeh-Borhan/discussions). Please comment on an issue to claim it before opening a pull request.
 >
 > **Sahifeh Borhan (صحیفه برهان)** transforms *Nahj al-Balagha* from a static archive into a **living, multi-perspective, citation-grounded cognitive dialogue** (*نفس دیجیتال نهج‌البلاغه*). Rather than relying on a single generic prompt or locking users to one vendor API, Sahifeh Borhan orchestrates a **7-Agent Hierarchical Wisdom Council** grounded in authentic Arabic sermons (*خطبه*), letters (*نامه*), and wisdoms (*حکمت*), linguistic root analyses, and psychological/legal frameworks — **compatible with ANY local model or cloud API key**.
 
